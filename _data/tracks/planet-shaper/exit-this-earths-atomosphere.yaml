@@ -6,7 +6,7 @@ release:
   month: 8
   day: 16
 covers:
-  - name: Single
+  - name: CTCD-011
     url: cdn://images/camellia/albums/CTCD-011.jpg
 albums:
   - planet-shaper
@@ -19,7 +19,7 @@ links:
   - label: Spotify
     url: https://open.spotify.com/track/0Ww4xWSspmcAO6N8zzaR3d
   - label: YouTube
-    url: https://www.youtube.com/watch?v=iwfui1__Ceo
+    url: https://youtu.be/QsuAKlNe_rI
   - label: Remake MV (Youtube)
     url: https://youtu.be/roTOI-GMqIw
   - label: Bandcamp

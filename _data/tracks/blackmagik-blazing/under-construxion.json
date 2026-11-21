@@ -1,0 +1,39 @@
+{
+    "title": "///Under Construxion///",
+    "length": "4:45",
+    "bpm": "",
+    "release": {
+        "year": 2019,
+        "month": 9,
+        "day": 1
+    },
+    "covers": [
+        {
+            "name": "CTCD-019",
+            "url": "cdn://images/camellia/albums/CTCD-019.png"
+        }
+    ],
+    "albums": [
+        "blackmagik-blazing"
+    ],
+    "credits": [
+        {
+            "role": "Composition",
+            "name": "かめりあ"
+        }
+    ],
+    "links": [
+        {
+            "label": "Spotify",
+            "url": "https://open.spotify.com/track/4Q3OgsT66RNNVvxBmf1p4W"
+        },
+        {
+            "label": "YouTube",
+            "url": "https://www.youtube.com/watch?v=kDAwNosmzNs"
+        },
+        {
+            "label": "Goodie set Designer 00unit",
+            "url": "https://x.com/00unit/status/1118489120030871552"
+        }
+    ]
+}

@@ -1,0 +1,35 @@
+{
+    "title": "Blackmagik Blazing",
+    "length": "4:32",
+    "bpm": "",
+    "release": {
+        "year": 2019,
+        "month": 9,
+        "day": 1
+    },
+    "covers": [
+        {
+            "name": "CTCD-019",
+            "url": "cdn://images/camellia/albums/CTCD-019.png"
+        }
+    ],
+    "albums": [
+        "blackmagik-blazing"
+    ],
+    "credits": [
+        {
+            "role": "Composition",
+            "name": "かめりあ"
+        }
+    ],
+    "links": [
+        {
+            "label": "Spotify",
+            "url": "https://open.spotify.com/track/7GxFuGtA1kJKPSsc8WLbrA"
+        },
+        {
+            "label": "YouTube",
+            "url": "https://www.youtube.com/watch?v=vYGNfiLe0uk"
+        }
+    ]
+}

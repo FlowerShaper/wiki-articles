@@ -1,0 +1,1 @@
+While this album released to global streaming on the 1st of September 2019, it was first sold at [Summer Comiket 2019](https://x.com/cametek/status/1160715461706731521) on the 9th-12th of August making the CD's release date the 9th of August 2019.

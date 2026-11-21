@@ -1,3 +1,5 @@
+As talked about in [this Youtube Short](https://youtube.com/shorts/yfk7TaEa8S4), "Atomosphere" was a spelling error from back when Camellia struggled much more with English that he now finds embarassing rather than an intentional fusion of the words "atom" and "atmosphere", though that has become the headcanon of many people.
+
 ## The MV & remake
 An MV featuring a remake of this song released on 2026/11/21 as a teaser for the Estella v0.5 demo, a rhythm game with story elements and a 2027/01/29 release. This remake was also made as a simple tribute to the song's fans that spurred on its large popularity as indicated by the first line of the Youtube description, "To everyone who has cherished this song over the years, thank you for making it so special..."
 

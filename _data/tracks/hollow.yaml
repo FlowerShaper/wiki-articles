@@ -1,0 +1,30 @@
+title: 空殻
+title_romanized: Hollow
+length: 2:38
+bpm: "215"
+single: true
+release:
+  year: 2026
+  month: 07
+  day: 22
+covers:
+  - name: Single
+    url: cdn://images/discography/singles/hollow-streaming.png
+  - name: In Falsus
+    url: cdn://images/discography/singles/hollow-game.png
+credits:
+  - role: Composition
+    name: かめりあ
+  - role: Vocals
+    name: ナノ
+  - role: Illustration (Streaming)
+    name: Shionty
+  - role: Illustration (In-Game)
+    name: すずなし
+links:
+  - label: Spotify
+    url: https://open.spotify.com/track/1NMBrgnc79a1dBdiK2cHz2
+  - label: YouTube
+    url: https://www.youtube.com/watch?v=TUq59wZa0dI
+  - label: YouTube (Music Video)
+    url: https://www.youtube.com/watch?v=HdVwCVWnsTQ

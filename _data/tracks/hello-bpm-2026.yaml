@@ -1,0 +1,17 @@
+title: Hello (BPM) 2026
+length: 3:22
+bpm: "2026"
+single: true
+release:
+  year: 2026
+  month: 02
+  day: 27
+covers:
+  - name: Single
+    url: cdn://images/discography/singles/hello-bpm-2026.png
+credits:
+  - role: Composition
+    name: かめりあ
+links:
+  - label: YouTube
+    url: https://www.youtube.com/watch?v=mi76Y2TbKgk

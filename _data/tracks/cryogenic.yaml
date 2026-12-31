@@ -1,0 +1,27 @@
+title: Cryogenic
+length: 2:20
+bpm: "145"
+single: true
+release:
+  year: 2026
+  month: 02
+  day: 21
+covers:
+  - name: Single
+    url: cdn://images/discography/singles/cryogenic-streaming.png
+  - name: In Falsus
+    url: cdn://images/discography/singles/cryogenic-game.png
+credits:
+  - role: Composition
+    name: かめりあ
+  - role: Vocals
+    name: Petra Gurin
+  - role: Illustration (Streaming)
+    name: Noyu
+  - role: Illustration (In-Game)
+    name: アオノアオ + Vormis.
+links:
+  - label: Spotify
+    url: https://open.spotify.com/album/48fKlxCCkqfzRcygDjk9gz
+  - label: YouTube
+    url: https://www.youtube.com/watch?v=vuUQmr_l58A

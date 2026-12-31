@@ -1,0 +1,23 @@
+title: Denamed
+length: 2:35
+bpm: "140"
+single: true
+release:
+  year: 2026
+  month: 05
+  day: 15
+covers:
+  - name: Single / Polytone
+    url: cdn://images/discography/singles/denamed-game.png
+  - name: YouTube
+    url: cdn://images/discography/singles/denamed-youtube.png
+credits:
+  - role: Composition
+    name: かめりあ
+  - role: Vocals
+    name: かめりあ
+links:
+  - label: Spotify
+    url: https://open.spotify.com/track/5jrv9WednIHNeLe2YGcPqB
+  - label: YouTube
+    url: https://www.youtube.com/watch?v=mi76Y2TbKgk
